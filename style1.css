@@ -185,6 +185,7 @@ ul li {
     align-items: center;
     JUSTIFY-CONTENT: CENTER;
    text-align: center;
+
 }
 
 .hero-tag {
@@ -212,7 +213,7 @@ ul li {
     width: 100%;
 }
 .content h1 {
-    font-size: clamp(2rem, 3vw, 2.5rem);
+    font-size: clamp(2rem, 3vw, 2.7rem);
     font-weight: bold;
     font-family: 'Montserrat', serif;
     padding-top: 3rem;
@@ -484,22 +485,52 @@ ul li {
     box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
     transition:var(--transition);
 }
+/* 
+.gallerie {
+  overflow: hidden;
+  width: 100%;
+  padding: 20px 0;
+}
 
+.track {
+  display: flex;
+  width: max-content;
+  animation: scroll 15s linear infinite;
+}
+
+.track img {
+  width: 250px;
+  height: 180px;
+  margin-right: 10px;
+  object-fit: cover;
+  border-radius: 10px;
+} */
+/* 
+@keyframes scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+} */
 .gallery {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: 1fr 1fr 1fr;
     gap: 1.5rem;
     justify-content: center;
     align-items: center;
     padding-top: 2rem;
-    /* width: 1200px; */
 }
+
 .gallery-item {
     border-radius: var(--radius);
     box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1);
     /* padding: 1.2rem; */
     max-width: 600px;
     border: solid 1px var(--border-color);
+    animation: 7s slide linear infinite;
+
    
 }
 .gallery-item img {
@@ -637,8 +668,8 @@ ul li {
     gap: 1.5rem;
 }
 .item{
-    background-color: var(--secondary-color);
-    box-shadow: inset 0 5px 10px rgba(0, 0, 0, 0.3);
+    background-color: var(--primary-color);
+    box-shadow: inset 0 5px 5px rgba(0, 0, 0, 0.3);
     padding: .5rem;
     border-radius: .3rem;
 }
@@ -700,7 +731,4 @@ iframe{
 i{
     /* font-size: 1.5rem; */
     padding: .2rem;
-}
-.facebook-f{
-    color: blue;
 }
